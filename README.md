@@ -37,4 +37,7 @@ Core capabilities:
 * **Facebook:** https://www.facebook.com/avioxtechnologiespvtltd
 * **X (Twitter):** https://x.com/AvioxT
 * **GitHub:** https://github.com/aviox-git
+* **Upwork Agency:** https://www.upwork.com/agencies/1092634452138008576/
+* **YouTube:** https://www.youtube.com/@AvioxTechnologies
 * **Engineering HQ:** Mohali, Punjab, India · **US Hub:** Minnesota, USA
+
