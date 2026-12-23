@@ -30,6 +30,11 @@ Core capabilities:
 ## Contact
 
 * **Website:** https://avioxtechnologies.com/
-* **Sales & Projects:** sales@avioxtechnologies.com
+* **Email:** sales@avioxtechnologies.com
 * **Careers:** hr@avioxtechnologies.com
+* **LinkedIn:** https://www.linkedin.com/company/aviox-technologies
+* **Instagram:** https://www.instagram.com/aviox_technologies_/
+* **Facebook:** https://www.facebook.com/avioxtechnologiespvtltd
+* **X (Twitter):** https://x.com/AvioxT
+* **GitHub:** https://github.com/aviox-git
 * **Engineering HQ:** Mohali, Punjab, India · **US Hub:** Minnesota, USA
