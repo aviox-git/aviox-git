@@ -6,7 +6,7 @@ From discovery to deployment, we engineer solutions around your operational requ
 
 ## What We Do
 
-Behind every solution is a full-stack team — so strategy, design, engineering, and AI ship as one product.
+Behind every solution is a full-stack team so strategy, design, engineering, and AI ship as one product.
 
 Core capabilities:
 * AI Agents & GenAI (RAG, workflow orchestration, governed permissions)
