@@ -1,16 +1,35 @@
-## Hi there 👋
+# Aviox Technologies
 
-<!--
-**aviox-git/aviox-git** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI Automation, Custom Software & Production Engineering**
 
-Here are some ideas to get you started:
+From discovery to deployment, we engineer solutions around your operational requirements, security needs, and growth plans.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What We Do
+
+Behind every solution is a full-stack team — so strategy, design, engineering, and AI ship as one product.
+
+Core capabilities:
+* AI Agents & GenAI (RAG, workflow orchestration, governed permissions)
+* Custom Software & SaaS platforms
+* Web Development & rapid MVP builds
+* AI Automation & document intelligence
+* UI/UX Design, Cloud & DevOps, and Data Engineering
+
+## How We Engineer
+
+* **Process before platform:** Map inputs, decisions, and data boundaries first.
+* **Boundaries before autonomy:** Clear human-in-the-loop controls.
+* **Evidence before claims:** Baseline metrics measured before and after rollout.
+* **Ownership after launch:** Monitoring, fallbacks, and named owners.
+
+## Industries & Stack
+
+* **Industries:** Banking & Lending, Healthcare & Life Sciences, Logistics & Supply Chain, Education & EdTech, Real Estate & PropTech
+* **Stack:** Python, React, Next.js, TypeScript, Node.js, PostgreSQL, AWS, Docker, Kubernetes, LangChain, OpenAI, Anthropic
+
+## Contact
+
+* **Website:** https://avioxtechnologies.com/
+* **Sales & Projects:** sales@avioxtechnologies.com
+* **Careers:** sales@avioxtechnologies.com
+* **Engineering HQ:** Mohali, Punjab, India · **US Hub:** Minnesota, USA
